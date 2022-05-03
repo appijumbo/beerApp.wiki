@@ -1,0 +1,1 @@
+This is a log of the development of the app.
